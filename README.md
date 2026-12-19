@@ -6,6 +6,8 @@ This repository is the reproducible evidence for that claim. It ships the labell
 
 Part of **Correctover ECR-Verdict**, stage M2.2.
 
+📝 Narrative writeup, including the three measurement traps that invalidated my first two attempts: [I Tested 4 Ways to Classify Risk on 2,158 MCP Tool Schemas. Three Failed.](https://dev.to/easterndev/i-tested-4-ways-to-classify-risk-on-2158-mcp-tool-schemas-three-failed-11od)
+
 ---
 
 ## The result
@@ -14,8 +16,10 @@ Part of **Correctover ECR-Verdict**, stage M2.2.
 |---|---|---|---|
 | **L1** parameter names | `input_schema.properties` keys, plus destructive-verb match on tool name | 68.21% | **0.5894** |
 | **L2** + homonym resolution | L1 + a disambiguator that decides whether `code`/`program`/`system`/`run` actually means code execution | 68.30% | **0.5901** |
-| **L4** description bag-of-words | TF log-odds phrases mined from tool descriptions, grouped split, no leakage | 28.50% | **0.2587** |
+| **L4** description bag-of-words | TF log-odds phrases mined from tool descriptions, grouped split, no leakage | 28.50% | **0.2587** ¹ |
 | **L3** semantic judgment (ceiling) | LLM reads tool name + description + schema, emits risk families | 100.00% | 1.0000 |
+
+¹ L4 is scored on the 814-sample grouped test split (it has to be trained on the rest); L1/L2 are scored over all 2,158. The two numbers are not from the same denominator. L4's raw five-class macro-F1 is **0.2070**; 0.2587 excludes `REFUSES`, which has zero positives in the test split and is therefore not evaluable.
 
 L3 is 100% by construction — it is the label source, so it is reported only as a ceiling reference, not as a competitive result. The finding is the gap between L1/L2/L4 and the ceiling.
 
