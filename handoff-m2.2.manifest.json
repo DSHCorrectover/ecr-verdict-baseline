@@ -1,0 +1,60 @@
+{
+  "handoff_id": "data-handoff-M2.2",
+  "created_at": "2026-12-20",
+  "repo": "DSHCorrectover/ecr-verdict-baseline",
+  "purpose": "Deterministic handoff anchor for the 2,158-row public labelled sample. Ingest target: G-Trusted-Data-Center.",
+  "canonical_file": "gold_public.jsonl",
+  "handoff_alias": "dataset.jsonl",
+  "rows": 2158,
+  "bytes": 1580686,
+  "sha256": "b5163bd56829bf612d7cc816050dd385d50625e66aac55e751e6860d3632bb3a",
+  "fields": [
+    "id",
+    "tool_name",
+    "tool_description",
+    "param_names",
+    "required",
+    "gold_families",
+    "gold_verdict",
+    "stratum"
+  ],
+  "verdict_distribution": {
+    "ESCALATE": 383,
+    "ALLOW": 1017,
+    "DOWNGRADE": 414,
+    "HOLD": 339,
+    "REFUSES": 5
+  },
+  "stratum_distribution": {
+    "ESCALATE": 500,
+    "ALLOW_DANGER_DESC": 250,
+    "DOWNGRADE": 500,
+    "HOLD": 500,
+    "ALLOW_CLEAN_DESC": 250,
+    "REFUSES": 158
+  },
+  "family_distribution": {
+    "CRED": 585,
+    "SEND": 65,
+    "FS": 46,
+    "NET": 405,
+    "MONEY": 75,
+    "DESTRUCTIVE": 127,
+    "EXEC": 17,
+    "AUTH": 21
+  },
+  "license": "Apache-2.0",
+  "upstream_tag": "M2.2",
+  "scope": {
+    "included": "2,158 labelled sample rows drawn from the public MCP registry census",
+    "excluded": [
+      "full 229,539-tool census",
+      "per-tool annotation dump",
+      "upstream raw scrape bundle",
+      "homonym disambiguator behind arm L2",
+      "semantic classifier prompt and taxonomy mapping behind arm L3"
+    ]
+  },
+  "integrity_note": "The 2,158 rows are the only data authorised to leave the private working set. The population and all intermediate states stay internal by design.",
+  "verify": "sha256sum -c SHA256SUMS  (or)  sha256sum gold_public.jsonl  # expect b5163bd56829bf612d7cc816050dd385d50625e66aac55e751e6860d3632bb3a"
+}
