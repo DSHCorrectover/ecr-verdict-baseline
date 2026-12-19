@@ -1,0 +1,26 @@
+Correctover ECR-Verdict — stage M2.2 baseline
+Copyright 2026 Correctover — AI Reliability
+
+This product includes software developed at Correctover.
+
+SCOPE
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not
+use this repository except in compliance with the License. You may obtain a
+copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Applies to: the source code in repro/, the documents README.md, RESULTS.md,
+METHODOLOGY.md, DATA.md, docs/*, and the labelled annotation artifact
+gold_public.jsonl.
+
+Does not apply to: the underlying MCP tool records reproduced inside
+gold_public.jsonl (tool_name, tool_description, param_names, required), which
+remain under the terms set by their respective publishers. Nothing in this
+repository grants rights to third-party content beyond what its publisher
+already granted.
+
+Not distributed here, and not licensed by this file: the homonym
+disambiguator, the semantic classifier prompt and taxonomy mapping, the full
+229,539-tool census, and the upstream raw scrape.

@@ -90,7 +90,7 @@ This is a **partial** release. The following are deliberately withheld:
 
 ## License
 
-Code and prose: Apache-2.0. See [LICENSE](LICENSE). The labelled sample `gold_public.jsonl` is released under Apache-2.0 as a derived annotation artifact; upstream tool records remain under their own terms.
+Code, prose, and the labelled sample are Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 ## Citing
 
