@@ -14,6 +14,15 @@ Part of **Correctover ECR-Verdict**, stage M2.2.
 > ablation numbers above are unaffected — they are computed on the rev2 labels and remain the record
 > of that run.
 
+> **Label revision (rev3.1).** Splitting `CRED` collapsed 138 rows to `ALLOW` and exposed a second
+> defect: 43 of those rows carried a mechanical `SEND` hint — a bare action verb — that had never
+> been adjudicated against the definition. All 43 descriptions were read in full. Three labels
+> changed (+2 `SEND`, −1 `SEND`), one boundary row is recorded with a note, 40 hold. **No verdict
+> moved**, because `SEND` is not an input to the verdict function — and the builder proves this
+> rather than asserting it, recomputing all 2,158 verdicts and aborting on any drift. rev3.1 keeps
+> `gold_families` intact and writes the new labels to a parallel `families` field, so rev3
+> consumers are unaffected. See [`rev3/REV3.1-NOTES.md`](rev3/REV3.1-NOTES.md).
+
 📝 Narrative writeup, including the three measurement traps that invalidated my first two attempts: [I Tested 4 Ways to Classify Risk on 2,158 MCP Tool Schemas. Three Failed.](https://dev.to/easterndev/i-tested-4-ways-to-classify-risk-on-2158-mcp-tool-schemas-three-failed-11od)
 
 ---
