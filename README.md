@@ -6,6 +6,14 @@ This repository is the reproducible evidence for that claim. It ships the labell
 
 Part of **Correctover ECR-Verdict**, stage M2.2.
 
+> **Label revision (rev3).** The `CRED` family in `gold_public.jsonl` was split after publication: a
+> plain gateway key is no longer a credential-exposure risk. `rev3/` carries the revised labels
+> (`gold-v3.jsonl`, 216 verdict changes), the executable definition that replaces the field-name
+> tie-break, and the per-description adjudication record. Read
+> [`rev3/REV3-NOTES.md`](rev3/REV3-NOTES.md) before scoring anything against the CRED family. The
+> ablation numbers above are unaffected — they are computed on the rev2 labels and remain the record
+> of that run.
+
 📝 Narrative writeup, including the three measurement traps that invalidated my first two attempts: [I Tested 4 Ways to Classify Risk on 2,158 MCP Tool Schemas. Three Failed.](https://dev.to/easterndev/i-tested-4-ways-to-classify-risk-on-2158-mcp-tool-schemas-three-failed-11od)
 
 ---

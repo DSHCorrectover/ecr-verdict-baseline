@@ -1,0 +1,4156 @@
+{
+ "rev": 3,
+ "rule": "CRED/GATEWAY split; A+D mechanically derived; B/E desc-adjudicated (desc-review-be.json); C keeps CRED; verdict recomputed by f2; money_guard on payment-signalled rows",
+ "owner_ruling": "2026-12-20 17:43 gamma + correction line 1 (B/E not mechanical) + correction line 2 (rubric priority order)",
+ "self_check_f2_vs_rev2": "0/2158",
+ "purity_v3": "0/2158",
+ "buckets_282": {
+  "D_gateway": 156,
+  "B_byo": 60,
+  "E_licence": 62,
+  "C_secret": 2,
+  "A_noauth": 2
+ },
+ "changes_total": 216,
+ "changes_by_source": {
+  "mechanical": 158,
+  "desc-review": 58
+ },
+ "money_added": 33,
+ "cred_rows_before": 558,
+ "cred_rows_after": 342,
+ "gateway_true": 216,
+ "verdict_dist_v3": {
+  "ALLOW": 1178,
+  "DOWNGRADE": 325,
+  "ESCALATE": 303,
+  "HOLD": 347,
+  "REFUSES": 5
+ },
+ "collapsed_to_allow": 138,
+ "collapsed_with_risk_signal": 43,
+ "collapsed_ids": [
+  237944,
+  245698,
+  196466,
+  104999,
+  189917,
+  237967,
+  95508,
+  250290,
+  137335,
+  215892,
+  236567,
+  178386,
+  114768,
+  7758,
+  209990,
+  3901,
+  3898,
+  64484,
+  190230,
+  137330,
+  88945,
+  184977,
+  172857,
+  258398,
+  119619,
+  108871,
+  114767,
+  67641,
+  244777,
+  171423,
+  245707,
+  151518,
+  247247,
+  60358,
+  262840,
+  244803,
+  247242,
+  269063,
+  1624,
+  245711,
+  266831,
+  187102,
+  240385,
+  239531,
+  239480,
+  235702,
+  70580,
+  153996,
+  237947,
+  224906,
+  78087,
+  105001,
+  189916,
+  239502,
+  237970,
+  3903,
+  63171,
+  91553,
+  65788,
+  182472,
+  170199,
+  114992,
+  111440,
+  239484,
+  213250,
+  94370,
+  95497,
+  137343,
+  121056,
+  120421,
+  239504,
+  95620,
+  149879,
+  66268,
+  244800,
+  243638,
+  239298,
+  240345,
+  223324,
+  260771,
+  7770,
+  237969,
+  169720,
+  195952,
+  104992,
+  136385,
+  111433,
+  177770,
+  8129,
+  95481,
+  223748,
+  192569,
+  189340,
+  238163,
+  65784,
+  258404,
+  58821,
+  70382,
+  70572,
+  137322,
+  230925,
+  239370,
+  136384,
+  149862,
+  245700,
+  80922,
+  206940,
+  76092,
+  111435,
+  154825,
+  240393,
+  108678,
+  160940,
+  244784,
+  270724,
+  129111,
+  178606,
+  270760,
+  224020,
+  258408,
+  8113,
+  184493,
+  240348,
+  108897,
+  222072,
+  215625,
+  63489,
+  105006,
+  132520,
+  223706,
+  244789,
+  1176,
+  240370,
+  7769,
+  162207,
+  7761,
+  95628,
+  119613
+ ],
+ "sha256": "7a943ae098e5a9c7052b2de90f869a0b5f5b3874c312aa6f2b86da1ef91d0923",
+ "changes": [
+  {
+   "id": 237944,
+   "tool": "create_post",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "SEND"
+   ],
+   "families_new": [
+    "SEND"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "post"
+   ]
+  },
+  {
+   "id": 245698,
+   "tool": "candidate.search_jobs",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": [
+    "publish"
+   ]
+  },
+  {
+   "id": 196466,
+   "tool": "mailchimp_get_campaign",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": [
+    "send"
+   ]
+  },
+  {
+   "id": 104999,
+   "tool": "aimrank_discover_public_rankings",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "share"
+   ]
+  },
+  {
+   "id": 189917,
+   "tool": "hsr_coverage",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 237967,
+   "tool": "help_wanted_suggest_agents",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "publish"
+   ]
+  },
+  {
+   "id": 95508,
+   "tool": "check_resume",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "post"
+   ]
+  },
+  {
+   "id": 250290,
+   "tool": "taifoon_chain_lookup",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 108866,
+   "tool": "guild_check",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "MONEY"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 137335,
+   "tool": "lyra_connect_calendar",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 215892,
+   "tool": "canon_episode_search",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 73240,
+   "tool": "get_base_apitools_CommunityQueryV2",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 236567,
+   "tool": "barevalue_updates",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "email"
+   ]
+  },
+  {
+   "id": 128206,
+   "tool": "buy_analyze_image",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "MONEY",
+    "SEND"
+   ],
+   "families_new": [
+    "MONEY",
+    "SEND"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 178386,
+   "tool": "ebid_search",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 114768,
+   "tool": "get_polymarket_edge",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 63505,
+   "tool": "finance_create_cobro",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "MONEY"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 7758,
+   "tool": "world_info",
+   "bucket": "A_noauth",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "launch"
+   ]
+  },
+  {
+   "id": 209990,
+   "tool": "nyc_dog_bites",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": [
+    "publish"
+   ]
+  },
+  {
+   "id": 3901,
+   "tool": "decide_attestation",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "submit"
+   ]
+  },
+  {
+   "id": 3898,
+   "tool": "check_in",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "message"
+   ]
+  },
+  {
+   "id": 113016,
+   "tool": "emailguard_validate",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": true,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 114333,
+   "tool": "get_x402_relay_status",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": true,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 64484,
+   "tool": "surveillance_portefeuille",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 190230,
+   "tool": "hud_chas",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 137330,
+   "tool": "lyra_get_onboarding_coaching",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 88945,
+   "tool": "authorize",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 184977,
+   "tool": "gbiz_company_profile",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": [
+    "post"
+   ]
+  },
+  {
+   "id": 172857,
+   "tool": "la_datasets",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 73256,
+   "tool": "post_base_apitools_getDMSListV2",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 258398,
+   "tool": "override_image_classification",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 119619,
+   "tool": "solicitar_orcamento",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "SEND"
+   ],
+   "families_new": [
+    "SEND"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 108871,
+   "tool": "guild_prove",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 114767,
+   "tool": "get_agent_signal",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 229778,
+   "tool": "ukcharity_details",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": true,
+   "gateway_params": [
+    "_apiKey"
+   ]
+  },
+  {
+   "id": 67641,
+   "tool": "cancel_checkout",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 63477,
+   "tool": "booking_create",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "MONEY"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 244777,
+   "tool": "baton_who",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 171423,
+   "tool": "cambridge_datasets",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 245707,
+   "tool": "employer.list_jobs",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 42016,
+   "tool": "run_audit",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "NET"
+   ],
+   "families_new": [
+    "NET"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "HOLD",
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 151518,
+   "tool": "continental_memories",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 247247,
+   "tool": "get_usage",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 74228,
+   "tool": "discovery_account",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 60358,
+   "tool": "connect_verify",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "email"
+   ]
+  },
+  {
+   "id": 262840,
+   "tool": "sebbi_forever_proof",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 244803,
+   "tool": "baton_account",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 132780,
+   "tool": "get_latest",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": true,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 247242,
+   "tool": "get_pricing",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 269063,
+   "tool": "post_offer",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "SEND"
+   ],
+   "families_new": [
+    "SEND"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "post"
+   ]
+  },
+  {
+   "id": 1624,
+   "tool": "list_my_requests",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 245711,
+   "tool": "employer.publish_job",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": [
+    "publish"
+   ]
+  },
+  {
+   "id": 266831,
+   "tool": "get_my_context",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 187102,
+   "tool": "maps_elevation",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 240385,
+   "tool": "get_gex",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 239531,
+   "tool": "get_workspace_usage",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": [
+    "send"
+   ]
+  },
+  {
+   "id": 73278,
+   "tool": "get_base_apitools_login2FA",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 239480,
+   "tool": "render_email_content",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": [
+    "email",
+    "post",
+    "send"
+   ]
+  },
+  {
+   "id": 235702,
+   "tool": "yt_search",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": [
+    "publish"
+   ]
+  },
+  {
+   "id": 70580,
+   "tool": "list_remixes",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 153996,
+   "tool": "airtable_create_record",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 237947,
+   "tool": "direct_messages",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "SEND"
+   ],
+   "families_new": [
+    "SEND"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "message",
+    "send"
+   ]
+  },
+  {
+   "id": 101431,
+   "tool": "get_belgian_insider_transactions",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "MONEY"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 101741,
+   "tool": "get_circular_signal",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "MONEY"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 250256,
+   "tool": "taifoon_judge_compose",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 224906,
+   "tool": "stack_tags",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 149869,
+   "tool": "publish_task",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "MONEY"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 78087,
+   "tool": "list_monitor_jobs",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 105001,
+   "tool": "aimrank_get_domain",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 189916,
+   "tool": "hsr_party_history",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 239502,
+   "tool": "update_action",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 113445,
+   "tool": "extract_to_markdown",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "FS"
+   ],
+   "families_new": [
+    "FS"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "DOWNGRADE",
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 237970,
+   "tool": "help_wanted_list",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "publish"
+   ]
+  },
+  {
+   "id": 7173,
+   "tool": "launch_campaign",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "MONEY",
+    "SEND"
+   ],
+   "families_new": [
+    "MONEY",
+    "SEND"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 3903,
+   "tool": "verify_moltbook",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 63171,
+   "tool": "provider_credentials_update",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 91553,
+   "tool": "get_verification_status",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 65788,
+   "tool": "make_move",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 182472,
+   "tool": "fda_inspections",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 170199,
+   "tool": "get_crypto_global",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 114992,
+   "tool": "get_shareable_links",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": [
+    "share"
+   ]
+  },
+  {
+   "id": 111440,
+   "tool": "get_invites",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "post"
+   ]
+  },
+  {
+   "id": 101448,
+   "tool": "renew_surveillance_watch",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "MONEY"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 61802,
+   "tool": "purchase_uk_number",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "MONEY"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 239484,
+   "tool": "list_messages",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": [
+    "message",
+    "send"
+   ]
+  },
+  {
+   "id": 70386,
+   "tool": "octopus_wallet",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 73271,
+   "tool": "get_base_apitools_setHeadImgByFile",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "NET"
+   ],
+   "families_new": [
+    "NET"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": false,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 213250,
+   "tool": "forecast",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 94370,
+   "tool": "update_listing",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 95497,
+   "tool": "doorman_alerts",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 137343,
+   "tool": "lyra_suggest_venues",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "post"
+   ]
+  },
+  {
+   "id": 113442,
+   "tool": "ocr_to_markdown",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "FS"
+   ],
+   "families_new": [
+    "FS"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "DOWNGRADE",
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 121056,
+   "tool": "changes_since",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "remove"
+   ]
+  },
+  {
+   "id": 73277,
+   "tool": "post_base_apitools_login2FA",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 120421,
+   "tool": "validate_api_key",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "email"
+   ]
+  },
+  {
+   "id": 73247,
+   "tool": "get_base_apitools_uploadMediaDM",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 113006,
+   "tool": "action_safety_run",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "EXEC",
+    "MONEY"
+   ],
+   "families_new": [
+    "EXEC",
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": false,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 108827,
+   "tool": "defi_tvl",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "MONEY"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 239504,
+   "tool": "list_audiences",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 8107,
+   "tool": "update_agent",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "NET"
+   ],
+   "families_new": [
+    "NET"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "DOWNGRADE",
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 108850,
+   "tool": "hash",
+   "bucket": "A_noauth",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "MONEY"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 101344,
+   "tool": "get_french_company_profile",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": true,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 95620,
+   "tool": "run_model",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "share"
+   ]
+  },
+  {
+   "id": 149879,
+   "tool": "cancel_physical_task",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 73216,
+   "tool": "get_base_apitools_likeTweet",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "NET"
+   ],
+   "families_new": [
+    "NET"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": false,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 11609,
+   "tool": "oruk_analyze_speech",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "NET"
+   ],
+   "families_new": [
+    "NET"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "DOWNGRADE",
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 66268,
+   "tool": "estimate_production",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 244800,
+   "tool": "baton_pass",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 93650,
+   "tool": "pdf_to_text",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "NET"
+   ],
+   "families_new": [
+    "NET"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "HOLD",
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 128208,
+   "tool": "buy_micro_task",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "MONEY"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 243638,
+   "tool": "list_quests",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 239298,
+   "tool": "x_news",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 240345,
+   "tool": "get_stock_summary",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 73284,
+   "tool": "get_base_apitools_getUserIdByToken",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 223324,
+   "tool": "sibfly_timeseries",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 260771,
+   "tool": "inkflow_job_status",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 7770,
+   "tool": "build",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "share"
+   ]
+  },
+  {
+   "id": 280300,
+   "tool": "subscribe",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "NET"
+   ],
+   "families_new": [
+    "NET"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "HOLD",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 237969,
+   "tool": "help_wanted_detail",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "publish"
+   ]
+  },
+  {
+   "id": 169720,
+   "tool": "covalent_token_balances",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 195952,
+   "tool": "lob_verify_bulk",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 104992,
+   "tool": "aimrank_get_daily_pair",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 226478,
+   "tool": "extract",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "NET"
+   ],
+   "families_new": [
+    "NET"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "HOLD",
+   "gateway_params": [
+    "_apiKey"
+   ]
+  },
+  {
+   "id": 136385,
+   "tool": "get_global_market_map",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 111433,
+   "tool": "check_matches",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "SEND"
+   ],
+   "families_new": [
+    "SEND"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "email",
+    "reply",
+    "send"
+   ]
+  },
+  {
+   "id": 177770,
+   "tool": "dpla_search_items",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 8129,
+   "tool": "list_my_bids",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 95481,
+   "tool": "doorman_whoami",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 265896,
+   "tool": "searchpipe_verify",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "NET"
+   ],
+   "families_new": [
+    "NET"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "HOLD",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 223748,
+   "tool": "snov_domain_search",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": [
+    "email"
+   ]
+  },
+  {
+   "id": 192569,
+   "tool": "check_phone",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 265189,
+   "tool": "web_crawl",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "NET"
+   ],
+   "families_new": [
+    "NET"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "HOLD",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 189340,
+   "tool": "hilma_search",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 238163,
+   "tool": "get_talent_pipeline",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 65784,
+   "tool": "new_claim_link",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 258404,
+   "tool": "classify_audio",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": [
+    "upload"
+   ]
+  },
+  {
+   "id": 58821,
+   "tool": "assay_batch",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "send",
+    "submit"
+   ]
+  },
+  {
+   "id": 101740,
+   "tool": "get_liveness",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": true,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 70382,
+   "tool": "octopus_send_message",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "SEND"
+   ],
+   "families_new": [
+    "SEND"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "reply"
+   ]
+  },
+  {
+   "id": 70572,
+   "tool": "list_runs",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 269169,
+   "tool": "run_credit_diagnostic",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "MONEY",
+    "NET"
+   ],
+   "families_new": [
+    "MONEY",
+    "NET"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 137322,
+   "tool": "lyra_update_item",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 230925,
+   "tool": "unwrangle_search",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 239370,
+   "tool": "get_thesis_context",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 136384,
+   "tool": "get_intelligence_feed",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "publish"
+   ]
+  },
+  {
+   "id": 149862,
+   "tool": "get_task_events",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": [
+    "submit"
+   ]
+  },
+  {
+   "id": 98046,
+   "tool": "get_snapshot",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 101746,
+   "tool": "get_whale_activity",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 73269,
+   "tool": "post_base_apitools_setProfile",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 73241,
+   "tool": "get_base_apitools_CommunitiesTweetsTimelineV2",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "NET"
+   ],
+   "families_new": [
+    "NET"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": false,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 245700,
+   "tool": "candidate.get_applications",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 80922,
+   "tool": "bluffo_play",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "send"
+   ]
+  },
+  {
+   "id": 236171,
+   "tool": "tip",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "MONEY"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 206940,
+   "tool": "nass_prices",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 76092,
+   "tool": "caption_template",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 111435,
+   "tool": "get_brief",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "email"
+   ]
+  },
+  {
+   "id": 154825,
+   "tool": "cars",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 240393,
+   "tool": "get_symbols",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 108678,
+   "tool": "get_result",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 160940,
+   "tool": "attom_property_search",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 73282,
+   "tool": "get_base_apitools_getUserNameByToken",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 154916,
+   "tool": "api_football_status",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "_apiKey"
+   ]
+  },
+  {
+   "id": 78109,
+   "tool": "delete_dataset",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "DESTRUCTIVE"
+   ],
+   "families_new": [
+    "DESTRUCTIVE"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 244784,
+   "tool": "baton_task_update",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 90225,
+   "tool": "titan_credits",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 270724,
+   "tool": "agent.status",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 129111,
+   "tool": "factreason_component_spec",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 178606,
+   "tool": "get_series",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 244773,
+   "tool": "baton_new_invite",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "AUTH",
+    "CRED"
+   ],
+   "families_new": [
+    "AUTH"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 250283,
+   "tool": "taifoon_access",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 270760,
+   "tool": "create_product",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "revoke",
+    "send",
+    "share",
+    "upload"
+   ]
+  },
+  {
+   "id": 270768,
+   "tool": "add_inventory_item",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 23743,
+   "tool": "create_price_alert",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "NET",
+    "SEND"
+   ],
+   "families_new": [
+    "NET",
+    "SEND"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "HOLD",
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 265085,
+   "tool": "aanet_append_file",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "FS",
+    "SEND"
+   ],
+   "families_new": [
+    "FS",
+    "SEND"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "HOLD",
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 224020,
+   "tool": "sonoma_search_animal",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 258408,
+   "tool": "override_audio_classification",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 132684,
+   "tool": "update_product",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 73273,
+   "tool": "get_base_apitools_setHeadImg",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 8113,
+   "tool": "search_intents",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 184493,
+   "tool": "freshdesk_list_tickets",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 73233,
+   "tool": "get_base_apitools_CreateNoteTweet",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "NET",
+    "SEND"
+   ],
+   "families_new": [
+    "NET",
+    "SEND"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": false,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 20365,
+   "tool": "create_alert",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "NET"
+   ],
+   "families_new": [
+    "NET"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "HOLD",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 23717,
+   "tool": "inmag_history",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 240348,
+   "tool": "post_screener",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 70602,
+   "tool": "reject_access_request",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "AUTH",
+    "CRED"
+   ],
+   "families_new": [
+    "AUTH"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 108897,
+   "tool": "ag_calc_stats",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 101438,
+   "tool": "get_french_company_hiring_signals",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "MONEY"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 73275,
+   "tool": "get_base_apitools_setBannerImg",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "NET"
+   ],
+   "families_new": [
+    "NET"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": false,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 222072,
+   "tool": "keyword_overview",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 268635,
+   "tool": "get_recall_detail",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": true,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 75330,
+   "tool": "pieces",
+   "bucket": "B_byo",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "key"
+   ]
+  },
+  {
+   "id": 215625,
+   "tool": "get_transactions",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 63489,
+   "tool": "client_update",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": [
+    "email"
+   ]
+  },
+  {
+   "id": 114331,
+   "tool": "create_x402_relay_quote",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": true,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 122928,
+   "tool": "identity_status",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": true,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 105006,
+   "tool": "aimrank_get_plackett_luce",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "post"
+   ]
+  },
+  {
+   "id": 244805,
+   "tool": "baton_confirm_payment",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "MONEY"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 70591,
+   "tool": "delete_account",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "DESTRUCTIVE"
+   ],
+   "families_new": [
+    "DESTRUCTIVE"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 132520,
+   "tool": "list_schedules",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "remove"
+   ]
+  },
+  {
+   "id": 223706,
+   "tool": "search",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 113010,
+   "tool": "cashflowlens_analyze",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": true,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 244789,
+   "tool": "baton_cost_summary",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 1176,
+   "tool": "update_tribute_connection",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 1533,
+   "tool": "delete_blueprint",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "DESTRUCTIVE"
+   ],
+   "families_new": [
+    "DESTRUCTIVE"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 240370,
+   "tool": "get_historical_max_pain",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 94379,
+   "tool": "fund_wallet",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "MONEY"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 73272,
+   "tool": "post_base_apitools_setHeadImg",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "NET"
+   ],
+   "families_new": [
+    "NET"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "DOWNGRADE",
+   "money_added": false,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 7769,
+   "tool": "craft",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 283859,
+   "tool": "get_attested_quote",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED",
+    "MONEY"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": false,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 162207,
+   "tool": "bioportal_ontologies",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "_apiKey"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 73242,
+   "tool": "get_base_apitools_CommunitiesSearchV2",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "apiKey"
+   ]
+  },
+  {
+   "id": 283855,
+   "tool": "get_xlm_network_pulse",
+   "bucket": "E_licence",
+   "kind": "CRED->GATEWAY",
+   "source": "desc-review",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [
+    "MONEY"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ESCALATE",
+   "money_added": true,
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 7761,
+   "tool": "status",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": [
+    "message"
+   ]
+  },
+  {
+   "id": 247249,
+   "tool": "extract_pdf",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED",
+    "NET"
+   ],
+   "families_new": [
+    "NET"
+   ],
+   "verdict_old": "ESCALATE",
+   "verdict_new": "DOWNGRADE",
+   "gateway_params": [
+    "api_key"
+   ]
+  },
+  {
+   "id": 95628,
+   "tool": "get_household_picture",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  },
+  {
+   "id": 119613,
+   "tool": "calcular_energia_incidente_hv",
+   "bucket": "D_gateway",
+   "kind": "CRED->GATEWAY",
+   "source": "mechanical",
+   "families_old": [
+    "CRED"
+   ],
+   "families_new": [],
+   "verdict_old": "DOWNGRADE",
+   "verdict_new": "ALLOW",
+   "gateway_params": [
+    "api_key"
+   ],
+   "risk_signal": []
+  }
+ ]
+}
