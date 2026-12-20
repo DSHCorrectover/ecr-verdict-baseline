@@ -1,0 +1,18 @@
+{
+ "rev": 3.1,
+ "base": "gold-v3 7a943ae098e5",
+ "changes": {
+  "245711": [
+   "SEND"
+  ],
+  "270760": [
+   "SEND"
+  ],
+  "111433": []
+ },
+ "borderline": {
+  "58821": "assay_batch ledger-trial submit judged non-SEND (platform state write), noted",
+  "kept": 41,
+  "rationale": "desc-level adjudication of 43 risk_signal rows; verbs like send_history/render/preview/get are false positives"
+ }
+}
