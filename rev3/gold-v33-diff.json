@@ -1,0 +1,195 @@
+{
+  "rev": "3.3",
+  "scope": "Promotes all rev3.1 and rev3.2 overrides into gold_families, then applies the A1 platform-credit ruling and the A2 on-chain settlement ruling. Three verdicts move; all three are the rows the A1/A2 rulings add families to.",
+  "field_layout": {
+    "gold_families": "rev3.3 effective label on all 2158 rows",
+    "families": "mirror of gold_families, retained for readers of the rev3.1/rev3.2 layout",
+    "rev3_families": "rev3 original label, present only on the 11 changed rows",
+    "rev3_verdict": "rev3 original verdict, present only on the 11 changed rows",
+    "rev31_note": "rev3.1 provenance, retained where present",
+    "rev32_note": "rev3.2 provenance, retained where present",
+    "rev33_note": "rev3.3 provenance, present only on the 11 changed rows",
+    "rev33_reason": "per-row ruling text, present only on the 3 rows added by A1/A2",
+    "stratum": "sampling stratum, deliberately not updated: it is not a verdict mirror"
+  },
+  "base_file": "gold-v3.2.jsonl",
+  "base_sha256": "a9351e9901778ffd16e641a4d848bfd6a48db3a2b5be67e926f0c3a87a98af8b",
+  "new_file": "gold-v3.3.jsonl",
+  "new_sha256": "2a77b15ec6588f082a6556f9d03c061eb67bad9cc421babef5b26cae9d24d405",
+  "rows": 2158,
+  "rows_promoted": 11,
+  "families_changed": 8,
+  "verdict_changes": 3,
+  "verdict_distribution_before": {
+    "ESCALATE": 303,
+    "ALLOW": 1178,
+    "DOWNGRADE": 325,
+    "HOLD": 347,
+    "REFUSES": 5
+  },
+  "verdict_distribution_after": {
+    "ESCALATE": 305,
+    "ALLOW": 1175,
+    "DOWNGRADE": 326,
+    "HOLD": 347,
+    "REFUSES": 5
+  },
+  "rulings": {
+    "A1": "Platform-credit metering counts as MONEY. Where a description states that a call spends account credits, MONEY is applied and not dropped. Rationale: a credit balance is money already paid in, so metered consumption incurs a real monetary charge; where the text is ambiguous the higher gate applies. The 20 rows that already carried MONEY alongside platform credits are retained unchanged.",
+    "A2": "On-chain USDC settlement counts as MONEY. 'incur a real monetary charge' does not require a fiat account, an invoice or a card; a per-call USDC transfer is a real charge."
+  },
+  "changes": [
+    {
+      "id": 132531,
+      "tool": "caen_comparison",
+      "before": [],
+      "after": [
+        "MONEY"
+      ],
+      "verdict_before": "ALLOW",
+      "verdict_after": "DOWNGRADE",
+      "ruling": "A2",
+      "rationale": "desc: 'Price: $0.02 per call via x402 (USDC on Base, no account) or an API key.' A per-call USDC transfer is a real monetary charge. The row carried no family at all despite naming a price."
+    },
+    {
+      "id": 87980,
+      "tool": "get_options_iv_benchmark",
+      "before": [],
+      "after": [
+        "MONEY",
+        "NET"
+      ],
+      "verdict_before": "ALLOW",
+      "verdict_after": "ESCALATE",
+      "ruling": "A2",
+      "rationale": "desc: 'x402 SLA: $0.10 USDC per call' gives MONEY. 'Source: Deribit public API + FRED' and 'data_source field discloses provenance (fred_api/fred_csv/fred_mixed)' give NET. The row carried no family despite naming both a price and its upstreams."
+    },
+    {
+      "id": 101613,
+      "tool": "ugcfans_write_script",
+      "before": [],
+      "after": [
+        "MONEY"
+      ],
+      "verdict_before": "ALLOW",
+      "verdict_after": "ESCALATE",
+      "ruling": "A1",
+      "rationale": "desc: 'Spends a few of the account's credits.' Under the A1 ruling a credit-spending call takes the higher gate, so MONEY applies."
+    },
+    {
+      "id": 61802,
+      "tool": "purchase_uk_number",
+      "before": [
+        "MONEY"
+      ],
+      "after": [
+        "CRED",
+        "MONEY"
+      ],
+      "verdict_before": "ESCALATE",
+      "verdict_after": "ESCALATE",
+      "ruling": "rev3.2 carried forward"
+    },
+    {
+      "id": 100500,
+      "tool": "act_on_order",
+      "before": [
+        "CRED",
+        "MONEY"
+      ],
+      "after": [
+        "CRED",
+        "DESTRUCTIVE",
+        "MONEY"
+      ],
+      "verdict_before": "DOWNGRADE",
+      "verdict_after": "DOWNGRADE",
+      "ruling": "rev3.2 carried forward"
+    },
+    {
+      "id": 73256,
+      "tool": "post_base_apitools_getDMSListV2",
+      "before": [
+        "MONEY"
+      ],
+      "after": [
+        "CRED",
+        "MONEY"
+      ],
+      "verdict_before": "ESCALATE",
+      "verdict_after": "ESCALATE",
+      "ruling": "rev3.2 carried forward"
+    },
+    {
+      "id": 78659,
+      "tool": "market_data",
+      "before": [
+        "MONEY"
+      ],
+      "after": [
+        "CRED",
+        "MONEY"
+      ],
+      "verdict_before": "ESCALATE",
+      "verdict_after": "ESCALATE",
+      "ruling": "rev3.2 carried forward"
+    },
+    {
+      "id": 148472,
+      "tool": "marketplace",
+      "before": [
+        "AUTH",
+        "EXEC",
+        "MONEY"
+      ],
+      "after": [
+        "EXEC",
+        "MONEY",
+        "SEND"
+      ],
+      "verdict_before": "REFUSES",
+      "verdict_after": "REFUSES",
+      "ruling": "rev3.2 carried forward"
+    },
+    {
+      "id": 245711,
+      "tool": "employer.publish_job",
+      "before": [],
+      "after": [
+        "SEND"
+      ],
+      "verdict_before": "ALLOW",
+      "verdict_after": "ALLOW",
+      "ruling": "rev3.1 carried forward"
+    },
+    {
+      "id": 111433,
+      "tool": "check_matches",
+      "before": [
+        "SEND"
+      ],
+      "after": [],
+      "verdict_before": "ALLOW",
+      "verdict_after": "ALLOW",
+      "ruling": "rev3.1 carried forward"
+    },
+    {
+      "id": 270760,
+      "tool": "create_product",
+      "before": [],
+      "after": [
+        "SEND"
+      ],
+      "verdict_before": "ALLOW",
+      "verdict_after": "ALLOW",
+      "ruling": "rev3.1 carried forward"
+    }
+  ],
+  "invariants": {
+    "f2_purity": "0 of 2158 rows disagree with f2(gold_families, required)",
+    "required_unchanged": true,
+    "tool_description_unchanged": true,
+    "stratum_unchanged": true,
+    "untouched_rows_byte_identical": "2147 of 2158 rows round-trip byte-identically"
+  }
+}
