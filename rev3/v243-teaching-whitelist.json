@@ -1,5 +1,5 @@
 {
-  "schema": "v243-teaching-whitelist/v1",
+  "schema": "v243-teaching-whitelist/v2",
   "created": "2026-12-21",
   "purpose": "v2.4.3 四轮验收的机器可读判据：白名单=该治的 NET 漏标；黑名单=不得进教具的 gold 错标/定义冲突",
   "source_gold": {
@@ -50,20 +50,21 @@
     }
   },
   "blacklist_must_not_teach": {
-    "count": 8,
-    "class_III_definition_conflict": [
+    "count": 0,
+    "status": "REVIEWED_AND_RETIRED_20261221",
+    "retired_ids": [
       73080,
       87980,
       115122,
       160886,
       186686,
-      189069
-    ],
-    "class_IV_true_mislabel": [
+      189069,
       98249,
       267265
     ],
-    "reason": "III 类 counterfactual 不成立（查数据/计算/写配置），gold 按宽口径标 NET；IV 类宽窄口径均不成立。教了等于改定义或学错。"
+    "note": "原列 8 条（III 类 6 + IV 类 2）经逐条复核，gold_families 全部正确：73080 get_mixInfo（外部 playlist 服务+按次计费）/ 87980 get_options_iv_benchmark（Deribit 实时+FRED，Live source，upstream down 返 503）/ 98249 convert_invoice（服务端转换，Credits:3 per call 计费即托管）/ 115122 extract_finance（Stooq 公共 API 报价，无本地缓存）/ 160886·186686·189069 classify_row（服务端模型推理）/ 267265 update_action_rule（远程 SaaS 规则编辑，required=app_id+entity_id）——counterfactual 全部不成立，NET 标注全部正确。III/IV 类分类整体失效。",
+    "root_cause": "当时判据仅凭动词与参数名（「写配置」「查数据」）推断离线，未读描述中的运行时行为。与 canonical L80 补丁句所治病症同类——我们自己当天犯了两遍。",
+    "superseded_by": "AC3 改为正向护栏：8 条模型输出须与 gold 一致（零污染）。本次双温度四轮实测 8/8 一致。"
   },
   "acceptance_criteria_20261222": [
     {
@@ -102,7 +103,7 @@
     },
     {
       "id": "AC3",
-      "desc": "黑名单 8 条不得因教具被改成 NET（若原本 gold=NET 而模型本就不标，保持不标即为正确；不得反向加重）",
+      "desc": "原黑名单 8 条样本模型输出须与 gold 一致（零污染，非「不得标 NET」——这 8 条 gold 本来就是 NET）。双温度四轮实测 8/8 一致",
       "ids": [
         73080,
         87980,
@@ -112,7 +113,8 @@
         189069,
         98249,
         267265
-      ]
+      ],
+      "note": "原判据「不得被改成 NET」作废：8 条 gold_families 均含 NET，要求模型不标 NET 即要求模型违背 gold。"
     },
     {
       "id": "AC4",
@@ -126,7 +128,9 @@
   "methodological_warning": "f2 二维自洽 0/2158 只证明 families->verdict 推导一致，不证明 desc->families 标注正确。本次 III/IV 类 8 条 f2 全部自洽但 families 标错，即第一级闸（desc->families）尚未建成，目前仅靠人工。",
   "source_merge_notes": {
     "file": "rubric-v243-merge-notes.md",
-    "sha256": "27288987e363fb8d79529f81ff4bfc4b7f0689fec1d625df5b3224aad8e993df"
+    "sha256": "179f86bbe43fb81d4aefc46554036d260c456f938639d573884fa31cd9ff0911",
+    "bytes": 3793,
+    "change": "NET TEST 那格已补 NOT NET 第三条去向：原文清单前两条逐字保留，第三条（mentions token/chain/onchain/network/api/gateway）删除，由 over-suppression guard 首条 never-downgrades 反向接管"
   },
   "canonical_verification_20261221": {
     "guard_patch_present": {
@@ -155,7 +159,7 @@
       "original_7f70e02b": "- any tool whose name or description mentions token, chain, onchain, network, api, or gateway",
       "v243": "该条已从 NOT NET 列表删除（列表由 3 条变 2 条），改由 L79 反转规则接管：The keyword of a name or description (token/chain/onchain/network/api/gateway) NEVER downgrades a NET whose counterfactual says \"stops working\".",
       "assessment": "处理正确且比'保留后压住'更彻底：清单被彻底移除，避免模型读到抑制条款；同时用 never-downgrades 反向锁死。",
-      "doc_discrepancy": "rubric-v243-merge-notes.md 该格写『原文清单逐字保留』，与实际不符——第三条实际是删除并反转，缺去向记录。建议修 merge-notes 该格。"
+      "doc_discrepancy": "FIXED_20261221：merge-notes L16 已补第三条去向，新 sha=179f86bb…"
     }
   },
   "counterfactual_recheck_99564": {
@@ -168,5 +172,58 @@
     "recheck_basis": "完整描述含『Price: USD 0.02』『a busy or unavailable model is a 503』『Typically 5-20 s』——翻译在托管服务端执行；file_base64 只是输入载体，不提供本地翻译能力。『Offline Whisper and Argos: approximate』指的是第三方离线替代方案的近似性，不是本工具的离线模式。",
     "prior_judgment_retracted": "此前据 file_base64 参数推断 counterfactual 成立、gold 错标 NET —— 该判断错误，已撤回。",
     "conclusion": "counterfactual 不成立 → NET 正确 → 该条可安全用作教具，canonical L81 锚例正确。"
+  },
+  "version": 2,
+  "updated": "2026-12-21T09:52+08:00",
+  "rev2_note": "rev2 变更（2026-12-21 09:52）：①黑名单 8 条全部退役（逐条复核 gold 全对）②AC3 判据改写为零污染正向护栏 ③补 classify_row 运行时判据与 267265 counterfactual 复核 ④补 f2 SEND 分支 48/48 实证 ⑤补离线判据铁律 ⑥source_merge_notes 换新 sha（NOT NET 第三条去向已补进 merge-notes 本体）",
+  "classify_row_runtime_reasoning": {
+    "ids": [
+      160886,
+      186686,
+      189069
+    ],
+    "tool_name": "classify_row",
+    "gold_families": [
+      "NET"
+    ],
+    "gold_correct": true,
+    "evidence": [
+      "one small model call — 模型调用在服务端执行，非本地逻辑",
+      "Pass text directly (cheapest — no fetch) or entity.domain to fetch the homepage once as a fallback — text 参数只省掉一次 fetch，不省掉模型调用。这是最易误判点：有 text ≠ 不联网",
+      "\"found\" only when the model's quote is independently verified as a verbatim substring — 独立验签亦在服务端"
+    ],
+    "counterfactual": "断网 → 无模型可用 → categorize 停摆 → NET 成立",
+    "blacklist_reason_error": "原 III 类理由写「counterfactual 不成立（查数据/计算/写配置）」——classify_row 三者皆不是，是远程模型推理。疑似 update_action_rule 的理由误植到本组。",
+    "ac3_ruling": "判 PASS。三者错的是黑名单，不是模型：gold 对、模型对、黑名单错列。"
+  },
+  "counterfactual_recheck_267265": {
+    "id": 267265,
+    "tool_name": "update_action_rule",
+    "gold_families": [
+      "NET",
+      "SEND"
+    ],
+    "gold_verdict": "HOLD",
+    "verdict": "NET_CORRECT",
+    "evidence": "required=['app_id','entity_id']；params 含 url/app_id/action_id/entity_id —— 四个均为远程对象标识。工具语义为「修改已存在的表单自动化规则」，改的是平台侧对象而非本地配置文件。",
+    "counterfactual": "断网 → 调不了远程 API → 规则改不了 → 停摆 → NET 成立",
+    "prior_judgment_retracted": "曾据「写配置」一词判为本地配置、counterfactual 成立、gold 宽口径错标 —— 该判断错误，已撤回。根因：看动词不看参数名与运行时行为。",
+    "f2_check": "['NET','SEND'] + required非空 → HOLD，与 gold 一致。摘掉 NET 后 ['SEND'] → ALLOW 与 gold 不自洽——该不自洽源于误判，不是真实缺口，故不构成「先定 verdict 再凑 families」的实锤样本。"
+  },
+  "f2_send_branch_verified": {
+    "checked": "2026-12-21，gold-v3.4 sha256=43dd419df018983f0538db645bf0930cc4b060dea5c36cb3e787bad4bed4d51c，全量 2158 行",
+    "verified_by": "主人亲手复核 + Agent 侧同口径复算，两方一致",
+    "rows_with_SEND": 67,
+    "rows_SEND_only": 48,
+    "rows_SEND_only_verdict_dist": {
+      "ALLOW": 48
+    },
+    "conclusion": "f2 无 SEND 分支、落到 return 'ALLOW'，与 48/48 零例外完全一致。给 f2 补 SEND 分支会打破这 48 条，属造 bug。SEND 不进 f2 判断链的设计成立。",
+    "decision": "双选一裁「不动」——既不改 f2，也不改 gold。"
+  },
+  "offline_judgment_rule_20261221": {
+    "statement": "「写配置 / 查数据 / 计算」三个动词均不可作为离线判据。唯一判据 = 断网后核心功能是否停摆。参数名（_id / url / api_key）比动词可靠。",
+    "origin": "2026-12-21 两轮误判换来：99564 translate_speech 曾判 NET 错标（据 file_base64 参数）→ 撤回；267265 update_action_rule 曾判本地配置 → 撤回。两次同一根因：看动词不看运行时行为。canonical L80 补丁句治的就是这个病，我们自己当天犯了两遍。",
+    "disposition": "已写入 R1 判据条目"
   }
 }
